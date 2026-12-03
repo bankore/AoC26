@@ -27,6 +27,12 @@ int main() {
     int max1 = 0, max2 = 0, max3 = 0;
     int id1 = 0, id2 = 0, id3 = 0;
 
+    int min1 = stevila.size() + 1;
+    int min2 = stevila.size() + 1;
+    int min3 = stevila.size() + 1;
+
+    int najmanj1 = 0, najmanj2 = 0, najmanj3 = 0;
+
     int stevec = 1;
 
     for(int i = 1; i < stevila.size(); i++) {
@@ -60,6 +66,28 @@ int main() {
         id3 = stevilo;
         }
 
+        if (stevec < min1) {
+            min3 = min2;
+            najmanj3 = najmanj2;
+
+            min2 = min1;
+            najmanj2 = najmanj1;
+
+        min1 = stevec;
+        najmanj1 = stevilo;
+        }
+        else if (stevec < min2) {
+        min3 = min2;
+        najmanj3 = najmanj2;
+
+        min2 = stevec;
+        najmanj2 = stevilo;
+        }
+        else if (stevec < min3) {
+        min3 = stevec;
+        najmanj3 = stevilo;
+        }
+
         stevec = 1;
         }
     }
@@ -72,6 +100,9 @@ int main() {
 
     long long rezultat = 1LL * id1 * id2 * id3;
     std::cout << rezultat << "\n";
+
+    long long rezultat2 = 1LL * najmanj1 * najmanj2 * najmanj3;
+    std::cout << "Rezultat drugega dela: " << rezultat2 << "\n";
 
     return 0;
 }
