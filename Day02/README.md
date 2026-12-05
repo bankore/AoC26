@@ -1,0 +1,2 @@
+1. del: Najprej preberemo datoteko input.txt, v katero smo prilepili podatke. Za vsak ukaz ga premikam po zaporedju "roygbv", dokler ne doseže naslednje zahtevane barve. Pri tem štejem korake. Če je zahtevana barva enaka trenutni, robot naredi cel krog oziroma 6 korakov.
+2. del: Ugotovimo, da bomo najdaljšo pot dosegli če zapišemo vse iste črke v enotno kupino in za prehod med skupinami izberemo najdaljši možni prehod. Ukaze uredimo s pomočjo stringa in ugnezdene for zanke.
