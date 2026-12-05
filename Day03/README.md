@@ -1,0 +1,2 @@
+1. del: Izvedemo branje input.txt, nato za vsako # privzamemo da je zgornje desno ogljišče in preštejemo koliko kvadratov tvori z drugimi # pri čemer morajo tvoriti poravnan kvadrat. Pozorni smo tudi na rob zemljevida.
+2. del: Da lahko popišemo še zarotirane kvadrate se moramo ogljišča kvadrata zapisati bolj matematično. Z definiranjem spremenljivke a in b, ter ne le d, lahko popišemo tudi vse zarotirane kvadrate. Pri definiranju a in b si lahko pomagamo s predstavo v koordinatnem sistemu.
